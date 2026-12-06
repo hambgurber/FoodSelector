@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Tiny5&display=swap');
+
+:root {
+    --primary: #003c00;
+    --button-color: #002c00;
+    --secondary: #00ff00;
+    --container: #444;
+    --border: #222;
+    --border-bright: #888;
+    --select: #000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #fff;
+    font-family: 'Tiny5', sans-serif;
+    font-weight: 900;
+}
+
+body {
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #000;
+}
+
+button {
+    border: none;
+    border-radius: 0;
+    background: var(--primary);
+    font-size: 2rem;
+    padding: 7px 15px;
+    color: #fff;
+    cursor: pointer;
+    text-align: center;
+    position: relative;
+}
+button::before {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    pointer-events: none;
+    background-color: var(--button-color);
+}
+button:hover {
+    transform: translateY(-2px);
+}
+button:hover::before {
+    height: 6px;
+}
+button:active {
+    transform: translateY(4px);
+}
+button:active::before {
+    height: 0px;
+}
+.selector-names {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+select {
+    background: var(--select);
+    color: #fff;
+    padding: 4px 13px;
+    border-radius: 0;
+    border-top: 4px solid var(--border);
+    border-right: 4px solid var(--border-bright);
+    border-bottom: 4px solid var(--border-bright);
+    border-left: 4px solid var(--border);
+    transition: all 0.2s ease-in-out;
+}
+.selectors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.selectors select {
+    width: 100%;
+}
+.filters {
+    display: flex;
+
+}
+.slider {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 17px;
+    align-items: center;
+    gap: 5px;
+    margin-top: 10px;
+    filter: hue-rotate(270deg);
+}
+input[type="radio"] {
+    position: relative;
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+}
+input[type="radio"]::before, input[type="radio"]::after {
+    position: absolute;
+    content: "";
+    width: 15px;
+    height: 15px;
+    top: 0;
+    left: 0;
+    transform: translate(4px, 4px);
+    background: var(--select);
+}
+input[type="radio"]:checked::after {
+    background: var(--secondary);
+    width: 10px;
+    height: 10px;
+    top: 2.5px;
+    left: 2.5px;
+    transform: translate(4px, 4px);
+}
+
+.container {
+    background: var(--container);
+    padding: 40px;
+    border: var(--border) 10px solid;
+    width: 500px;
+    position: relative;
+}
+.container::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: var(--border);
+    position: absolute;
+    top: 17px;
+    left: 20px;
+    transform: rotate(30deg);
+    z-index: 1;
+}
+
+.container::after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: var(--border);
+    position: absolute;
+    bottom: 17px;
+    right: 20px;
+    transform: rotate(30deg);
+    z-index: 1;
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 100%;
+    }
+}
+
+#decision {
+    margin-top: 10px;
+    background: var(--select);
+    border-top: 4px solid var(--border);
+    border-right: 4px solid var(--border-bright);
+    border-bottom: 4px solid var(--border-bright);
+    border-left: 4px solid var(--border);
+    width: 100%;
+    height: 250px;
+    overflow-y: auto;
+}
+

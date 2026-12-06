@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台日午餐選擇器3000 無AI版本</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js"
+        integrity="sha512-LAwtVcZXPhBWVFQr9JK27ozsjKIZWJ6Y811gxInOV82L55pvK12upCcTye8dhlVJ5iIllnd4LO0zq9Ue80vxbQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js" defer></script>
+</head>
+
+<body>
+    <h1>Handmade food selector 3000</h1>
+    <div class="container">
+        <div class="selector-names">
+            <p>不吃 Avoid 苦手</p><p>辣度上限 Spice max 辛さ上限</p>
+        </div>
+        <div class="selectors">
+            <select autocomplete="off" name="noeat" id="no-eat">
+                <option value="null" selected>無 none</option>
+                <option value="牛 beef 牛肉">牛 beef 牛肉</option>
+                <option value="豬 pork 豚肉">豬 pork 豚肉</option>
+                <option value="雞 chicken 鶏肉">雞 chicken 鶏肉</option>
+            </select>
+            <select autocomplete="off" name="spiciness" id="spiciness">
+                <option value="2" selected>2 都可 any</option>
+                <option value="1">1 小辣 mild 少し辛い</option>
+                <option value="0">0 不辣 none なし</option>
+            </select>
+        </div>
+        <div class="filters">
+            <input autocomplete="off" value="any" type="radio" name="main" id="any" checked>
+            <label for="any">any</label>
+            <input autocomplete="off" value="飯 rice ご飯" type="radio" name="main" id="rice">
+            <label for="rice">飯 Rice ご飯</label>
+            <input autocomplete="off" value="麵 noodles 麺" type="radio" name="main" id="noodles">
+            <label for="noodles">麵 Noodles 麺</label>
+        </div>
+        <div class="filters">
+            <input autocomplete="off" value="any" type="radio" name="soup" id="any" checked>
+            <label for="any">any</label>
+            <input autocomplete="off" value="有 yes あり" type="radio" name="soup" id="soupy">
+            <label for="soupy">有湯 Soupy 汁あり</label>
+            <input autocomplete="off" value="沒有 no なし" type="radio" name="soup" id="dry">
+            <label for="dry">乾的 Dry 汁なし</label>
+        </div>
+        <div class="filters">
+            <input autocomplete="off" value="any" type="radio" name="heaviness" id="any" checked>
+            <label for="any">any</label>
+            <input autocomplete="off" value="是 yes 揚げ物" type="radio" name="heaviness" id="fried">
+            <label for="fried">炸的 Fried 揚げ物</label>
+            <input autocomplete="off" value="不是 no 違う" type="radio" name="heaviness" id="light">
+            <label for="light">清淡 Light あっさり</label>
+        </div>
+        <div class="filters">
+            <input autocomplete="off" value="any" type="radio" name="country" id="any" checked>
+            <label for="any">any</label>
+            <input autocomplete="off" value="台灣 Taiwan 台湾" type="radio" name="country" id="taiwan">
+            <label for="taiwan">台灣 Taiwan 台湾</label>
+            <input autocomplete="off" value="日本 Japan 日本" type="radio" name="country" id="japan">
+            <label for="japan">日本 Japan 日本</label>
+        </div>
+        <div class="slider">
+            <input autocomplete="off" type="range" name="budget" id="budget" min="0" max="1000" step="5" value="0">
+            <label for="budget">budget NT$0 / ¥0</label>
+        </div>
+        <br><button id="decide">decide.</button>
+        <p id="decision"></p>
+    </div>
+</body>
+
+</html>
