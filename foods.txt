@@ -14,7 +14,8 @@ id:63 | 國家:台灣 Taiwan 台湾 | 中文:義大利麵 | 價位:120 TWD | 含
 id:64 | 國家:台灣 Taiwan 台湾 | 中文:雞肉飯 | 價位:130 TWD | 含肉:雞 chicken 鶏肉 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:飯 rice ご飯 | 來源:外面買(外送) bought outside 外で購入 | 心得:好吃 | 提供者:1
 id:65 | 國家:台灣 Taiwan 台湾 | 中文:炸水餃 | 價位:65 TWD | 含肉:豬 pork 豚肉 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:是 yes 揚げ物 | 主食:其他 other その他 | 來源:學校熱食部 cafeteria 学食 | 心得:脆脆的!讓水餃變得別有一番風味 | 提供者:Hebe
 id:66 | 國家:台灣 Taiwan 台湾 | 中文:鍋燒意麵 | 價位:150 TWD | 含肉:豬 pork 豚肉, 牛 beef 牛肉, 雞 chicken 鶏肉 | 辣度:0 不辣 none なし | 有湯:有 yes あり | 炸:不是 no 違う | 主食:麵 noodles 麺 | 來源:外面買(外送) bought outside 外で購入 | 心得:好吃 | 提供者:蘿菠
-id:67 | 國家:台灣 Taiwan 台湾 | 中文:鍋貼 | 價位:100 TWD | 含肉:豬 pork 豚肉 | 辣度:1 小辣 mild 少し辛い | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:其他 other その他 | 來源:外面買(外送) bought outside 外で購入 | 心得:好吃 | 提供者:yun
+"id:67 | 國家:台灣 Taiwan 台湾 | 中文:鍋貼 | 價位:100 TWD | 含肉:豬 pork 豚肉 | 辣度:1 小辣 mild 少し辛い | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:其他 other その他 | 來源:外面買(外送) bought outside 外で購入 | 心得:好吃
+ | 提供者:yun"
 id:68 | 國家:台灣 Taiwan 台湾 | 中文:培根義大利麵 | 價位:90 TWD | 含肉:無 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:麵 noodles 麺 | 來源:外面買(外送) bought outside 外で購入 | 心得:很好吃 | 提供者:松高燈
 id:69 | 國家:台灣 Taiwan 台湾 | 中文:湯餅舖牛奶鍋烏龍麵 | 價位:130 TWD | 含肉:豬 pork 豚肉 | 辣度:0 不辣 none なし | 有湯:有 yes あり | 炸:不是 no 違う | 主食:麵 noodles 麺 | 來源:外面買(外送) bought outside 外で購入 | 心得:選擇很多也很好吃可以常買 | 提供者:人
 id:70 | 國家:台灣 Taiwan 台湾 | 中文:炒飯 | 價位:65 TWD | 含肉:豬 pork 豚肉 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:飯 rice ご飯 | 來源:學校熱食部 cafeteria 学食 | 心得:好吃 | 提供者:安
@@ -22,3 +23,10 @@ id:71 | 國家:台灣 Taiwan 台湾 | 中文:牛奶火鍋+烏龍麵 | 價位:130
 id:72 | 國家:台灣 Taiwan 台湾 | 中文:焗烤肉醬義大利麵 | 價位:100 TWD | 含肉:豬 pork 豚肉 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:麵 noodles 麺 | 來源:外面買(外送) bought outside 外で購入 | 心得:樸實無華但實在 | 提供者:Aaron
 id:73 | 國家:台灣 Taiwan 台湾 | 中文:炒泡麵 | 價位:100 TWD | 含肉:豬 pork 豚肉 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:麵 noodles 麺 | 來源:外面買(外送) bought outside 外で購入 | 心得:好吃 | 提供者:ya
 id:74 | 國家:台灣 Taiwan 台湾 | 中文:水餃+酸辣湯 | 價位:120 TWD | 含肉:豬 pork 豚肉 | 辣度:0 不辣 none なし | 有湯:有 yes あり | 炸:不是 no 違う | 主食:其他 other その他 | 來源:外面買(外送) bought outside 外で購入 | 心得:好吃好吃 | 提供者:lin:D
+id:75 | 國家:台灣 Taiwan 台湾 | 中文:辣牛五花泡菜鍋 | 價位:240 TWD | 含肉:牛 beef 牛肉 | 辣度:1 小辣 mild 少し辛い | 有湯:有 yes あり | 炸:不是 no 違う | 主食:麵 noodles 麺 | 來源:外面買(外送) bought outside 外で購入 | 心得:很好吃，算平價 | 提供者:松高燈
+id:76 | 國家:台灣 Taiwan 台湾 | 中文:牛丼 | 價位:100 TWD | 含肉:牛 beef 牛肉 | 辣度:1 小辣 mild 少し辛い | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:飯 rice ご飯 | 來源:外面買(外送) bought outside 外で購入 | 心得:good | 提供者:geoge
+id:77 | 國家:台灣 Taiwan 台湾 | 中文:披薩 | 價位:2500 TWD | 含肉:豬 pork 豚肉, 牛 beef 牛肉, 雞 chicken 鶏肉 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:是 yes 揚げ物 | 主食:其他 other その他 | 來源:外面買(外送) bought outside 外で購入 | 心得:好吃 | 提供者:584756156231564540510
+id:78 | 國家:台灣 Taiwan 台湾 | 中文:蟹黃麵 | 價位:250 TWD | 含肉:無 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:麵 noodles 麺 | 來源:外面買(外送) bought outside 外で購入 | 心得:超級好吃 | 提供者:huss
+id:79 | 國家:日本 Japan 日本 | 中文:tonkatsu bento | 價位:600 JPY | 含肉:豬 pork 豚肉 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:是 yes 揚げ物 | 主食:飯 rice ご飯 | 來源:學校訂 school-ordered 学校注文 | 心得:It's hot and yummy. | 提供者:chihana
+id:80 | 國家:日本 Japan 日本 | 中文:KARAAGEBENTO | 價位:700 JPY | 含肉:雞 chicken 鶏肉 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:是 yes 揚げ物 | 主食:飯 rice ご飯 | 來源:學校訂 school-ordered 学校注文 | 心得:DELICIOUS | 提供者:SOSUKE
+id:81 | 國家:日本 Japan 日本 | 中文:cream box | 價位:160 JPY | 含肉:無 | 辣度:0 不辣 none なし | 有湯:沒有 no なし | 炸:不是 no 違う | 主食:麵包 bread パン | 來源:福利社 school shop 購買 | 心得:This is a famous food in Fukushima. So delicious! | 提供者:yuuuu
