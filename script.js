@@ -26,7 +26,7 @@
                 if (isSoup !== 'any' && food['有湯'] !== isSoup) return false;
                 if (heaviness !== 'any' && food['炸'] !== heaviness) return false;
                 if (country !== 'any' && food['國家'] !== country) return false;
-                if (spiciness < parseInt(food['辣度'][0])) return false;
+                if (spiciness < parseInt(food?['辣度']?[0])) return false;
                 if (
                     (!isNaN(parseInt(food['價位'].replace(' TWD', ''))) ? parseInt(food['價位'].replace(' TWD', '')) : parseInt(food['價位'].replace(' JPY', '')) / 5)
                     > budget) return false;
